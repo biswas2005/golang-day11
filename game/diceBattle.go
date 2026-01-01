@@ -41,13 +41,16 @@ func DiceBattle() {
 		default:
 			fmt.Println("Invalid choice.")
 		}
-		if userScore > computerScore {
-			fmt.Println("YOU WIN..")
-		} else if computerScore > userScore {
-			fmt.Println("YOU LOOSE.!")
-		} else {
-			fmt.Println("It's a DRAW.")
-		}
 
 	}
+	if userScore > computerScore {
+		fmt.Println("YOU WIN..")
+	} else if computerScore > userScore {
+		fmt.Println("YOU LOOSE.!")
+	} else {
+		fmt.Println("It's a DRAW.")
+	}
+	fmt.Println("Player Score:", userScore)
+	fmt.Println("Computer Score:", computerScore)
+	fmt.Println("Draw:", draw)
 }
